@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Table - Aangan Kitchen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1><b>Book a Table</b></h1>
+<nav>
+<a href="index.html">Home</a> 
+<a href="about.html">About</a> 
+<a href="menu.html">Menu</a> 
+<a href="visit.html">Visit Us</a> 
+<a href="enquiry.html">Book a Table</a>
+</nav>
+</header>
+<p>Enter your details and preferred date and time below. This form demonstrates how a table enquiry can be collected.</p>
+<form onsubmit="return checkForm()">
+<p><label for="name">Your name:</label><br>
+<input type="text" id="name"></p>
+<p><label for="phone">Phone number (10 digits):</label><br>
+<input type="text" id="phone"></p>
+<p><label for="email">Email address:</label><br>
+<input type="text" id="email"></p>
+<p><label for="date">Date:</label><br>
+<input type="date" id="date"></p>
+<p><label for="time">Preferred time:</label><br>
+<input type="time" id="time"></p>
+<p><label for="guests">Number of guests:</label><br>
+<select id="guests">
+<option value="">Select guests</option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5">5</option>
+<option value="6">6</option>
+<option value="7">7</option>
+<option value="8">8 or more</option>
+</select></p>
+<button type="submit">Send Enquiry</button>
+</form>
+<p id="message"></p>
+
+<p>This project form shows a confirmation on the page. It does not send a live reservation.</p>
+<footer>
+<h3>Aangan Kitchen</h3>
+<p>Dehradun, Uttarakhand</p>
+<p>Open daily: 11:00 AM to 11:00 PM</p>
+<p>Phone: 9876543210 | Email: hello@aangankitchen.example (sample details)</p>
+<p>For table enquiries, visit our <a href="enquiry.html">Book a Table</a> page.</p>
+<p>Open daily: 11:00 AM to 11:00 PM</p>
+<p><a href="index.html">Back to Home</a></p>
+<p>&copy; 2026 Aangan Kitchen</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
